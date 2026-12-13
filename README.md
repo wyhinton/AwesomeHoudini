@@ -125,6 +125,7 @@ Note that not all assets may be compatible with your houdini licensce/version.
         - [MLOPS](https://github.com/Bismuth-Consultancy-BV/MLOPs) Machine Learning Toolset for Houdini
         - [Houdini-MCP](https://github.com/capoomgit/houdini-mcp) HoudiniMCP allows you to control SideFX Houdini from Claude using the Model Context Protocol (MCP).
         - [Houdini Agent](https://github.com/Kazama-Suichiku/Houdini-Agent) AI agent that works inside a live Houdini session: describe a scene and it builds the node network, writes VEX, renders, checks the result and fixes it. Undo steps and checkpoints, plan mode, works with Claude, ChatGPT and Google subscriptions, DeepSeek, OpenRouter or any OpenAI / Anthropic-compatible model. Also drives Unreal Engine. MIT.
+        - [dcc-mcp-houdini](https://github.com/dcc-mcp/dcc-mcp-houdini) MCP adapter to build editable procedural networks in Houdini: inspect node graphs, author geometry and automate animation/rendering. MIT; needs a running Houdini host.
       
     - ### KineFx
        - [Kinefx Tools](https://github.com/kamilhepner/kinefx_tools) Collection of rigging tools and utils for Houdini Kinefx 
